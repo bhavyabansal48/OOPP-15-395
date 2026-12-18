@@ -20,12 +20,27 @@ class student{
 };
 int main(){
     vector<student>stu;
+      vector<student>::iterator it;
     stu.push_back(student(1,"ram","CSE",100));
     stu.push_back(student(2,"raj","CS",10));
-    // stu[0].show();
-    // stu[1].show();
-    // also print using loop 
-    for(int i=0;i<stu.size();i++){
-        stu[i].show();
+    stu[0].show();
+    stu[1].show();
+    
+    // for(it=stu.begin();it!=stu.end();it++){
+    //     it->show();
+    // }
+    for(student s: stu){
+        cout<<s<<endl;
     }
+    // vector<int>v[5];
+    // v[0]={1};
+    // v[1]={1,2};
+    // v[2]={1,2,3};
+    // for(int i=0;i<5;i++){
+    //     for(int j=0;j<v[i].size();j++){
+    //         cout<<v[i][j]<<" , ";
+            
+    //     }
+    //     cout<<endl;
+    // }
 }
